@@ -6,4 +6,7 @@ export default defineConfig({
   build: {
     chunkSizeWarningLimit: 1600,
   },
+  preview: {
+    allowedHosts: ['oxy-project1.onrender.com', '.onrender.com'],
+  },
 });
